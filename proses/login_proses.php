@@ -26,7 +26,7 @@ try {
     $_SESSION['role'] = 'admin';
 
     // 2. Arahkan (redirect) ke dashboard admin
-    header("Location: ../admin/halamann.php");
+    header("Location: ../admin/halaman_admin.php");
         exit; // Hentikan skrip
 }
 
@@ -44,7 +44,7 @@ if ($user && $password == $user['password']) {
     $_SESSION['role'] = 'siswa';
 
         // 2. Arahkan ke dashboard siswa
-    header("Location: ../admin/halaman.php");
+    header("Location: ../halaman_utama.php");
         exit; // Hentikan skrip
     }
 

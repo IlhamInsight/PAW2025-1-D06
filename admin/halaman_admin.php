@@ -6,8 +6,8 @@ header("Pragma: no-cache");
 header("Expires: 0"); // Pastikan halaman kadaluwarsa di masa lalu
 
 session_start();
-if (!isset($_SESSION['role']) || $_SESSION['role'] != 'siswa') {
-    header("Location: index.php");
+if (!isset($_SESSION['role']) || $_SESSION['role'] != 'admin') {
+    header("Location: ../index.php");
     exit; // WAJIB: Hentikan skrip agar HTML di bawah tidak tampil
 }
 ?>
@@ -23,6 +23,6 @@ if (!isset($_SESSION['role']) || $_SESSION['role'] != 'siswa') {
 	<b>INI HALAMAN ADMIN</b><br>
 	<a href="form_pendaftaran.php">Pendaftaran</a><br>
 	<a href="form_edit_profil.php">Edit Profil</a><br>
-	<a href="tetap/logout.php">logout</a>
+	<a href="../tetap/logout.php">logout</a>
 </body>
 </html>
