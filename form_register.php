@@ -24,7 +24,7 @@ try {
     </head>
 <body>
 
-    <form action=".../register_proses.php" method="POST">
+    <form action="proses/register_proses.php" method="POST">
         <b>INI ADALAH HALAMAN REGISTER</b><br>
         <label for="username">Username</label>
         <input type="text" name="username"><br>
